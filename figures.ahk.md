@@ -32,7 +32,9 @@ This is run with two separate hotkeys: first, `alt p` starts the figure process,
 The `alt s` command is always active in Inkscape, so if you (for some reason) are using `alt s` to mean something else sometimes, make sure you end this script when you're not writing. You can also use `enter` instead of `tab`, but I suggest sticking with `tab`, as it causes fewer issues. `enter` is more there as a failsafe.
 
 ## Differences
-First, you can't search your figures in the same way here. I'm working on something that will let you easily pull up figures to edit them, etc., but it will probably be under a different hotkey. (Probably `alt shift p`.) There also aren't any of the drawing commands/text commands yet (those will come, probably in a separate file).
+**Most importantly,** you can only use one-word file names. I don't plan on making a workaround for that one, sorry. I'm not nearly good enough at RegEx to get it to work, and be editable, and not break anything else.
+
+You can't search your figures in the same way here. I'm working on something that will let you easily pull up figures to edit them, etc., but it will probably be under a different hotkey. (Probably `alt shift p`.) There also aren't any of the drawing commands/text commands yet (those will come, probably in a separate file).
 
 Also, it's just generally a little less elegant. Part of that is my limitations, part of that is the medium. Either way, it's a little rough around the edges. So just expect to see more screen flickering than you might expect.
 
