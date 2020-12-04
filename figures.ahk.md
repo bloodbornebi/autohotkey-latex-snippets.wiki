@@ -1,6 +1,17 @@
 # Requirements
 This one requires Inkscape. It also requires you to have a bit more patience with configuration. It is recommended you read [the original article](https://castel.dev/post/lecture-notes-2/#creating-and-including-figures-quickly) because it has some important information re. packages, etc.
 
+## Organization set-up
+This script requires you to have a very specific organization set-up for your notes. Because of issues with how AHK pulls a directory, I wasn't able to get it to look at the directory of the file you're writing. So it expects a file structure like this:
+
+    ..\notes\
+    |--- figures\
+    |    |--- template.svg
+    |--- math.tex
+    |--- math2.tex
+
+Which is definitely awkward. (On the other hand, this does let you reuse figures, etc., so maybe it's not terrible?)
+     
 # Configuration
 You'll need to check all of the directories to make sure they're correct, since they're mostly hard-coded in. Additionally, this one requires the same code that Castel has in his preamble.
 
